@@ -1,0 +1,4 @@
+This content will overwrite any existing content.
+Using 'w' mode deletes previous content.
+Appending new content to the file.
+This will not overwrite the previous content.

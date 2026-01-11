@@ -1,0 +1,5 @@
+wish,18,saleman
+thanks,60,cleaner
+prap,99,coach
+nono,40,stoker
+sour,89,security
